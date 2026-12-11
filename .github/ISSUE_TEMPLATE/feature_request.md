@@ -9,7 +9,7 @@ assignees: ''
 
 **Support the Development**
 Have you contributed with at least a small donation to support the development of this project? While not required, it helps us prioritize requests.
-- Donate via PayPal: [https://www.paypal.me/kyberneees](https://www.paypal.me/kyberneees)
+- Sponsor via GitHub Sponsors: [https://github.com/sponsors/BackendStack21](https://github.com/sponsors/BackendStack21)
 
 **Problem Statement**
 Is your feature request related to a problem? Please provide a clear and concise description of what the problem is. E.g., "I'm always frustrated when [...]"
